@@ -48,7 +48,14 @@ keybinds {
         unbind "Ctrl p"
         bind "Alt p" { SwitchToMode "Normal"; }
     }
-
+    shared_except "locked" "resize" {
+        unbind "Ctrl n"
+        bind "Alt n" { SwitchToMode "Resize"; }
+    }
+    resize {
+        unbind "Ctrl n"
+        bind "Alt n" { SwitchToMode "Normal"; }
+    }
     // Tab mode on Alt t, Ctrl t freed for the shell
     shared_except "locked" "tab" {
         unbind "Ctrl t"
